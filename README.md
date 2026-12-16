@@ -459,7 +459,7 @@ Thanks to all authors of the paper/repository I cite :D
 
 ### General Tuning
 
-1. [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://arxiv.org/pdf/2603.28809) [arXiv 26] [![](https://img.shields.io/github/stars/Wangyibo321/WAter?style=social&label=Code+Stars)](https://github.com/Wangyibo321/WAter)
+1. [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://arxiv.org/pdf/2603.28809) [VLDB 27] [![](https://img.shields.io/github/stars/Wangyibo321/WAter?style=social&label=Code+Stars)](https://github.com/Wangyibo321/WAter)
 2. [AGRL: An Agentic GraphRAG Framework with Reinforcement Learning for Database Configuration Debugging]() [SIGMOD 27]
 3. [AgentTune: An Agent-Based Large Language Model Framework for Database Knob Tuning]() [SIGMOD 26]
 4. [𝜆-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://dl.acm.org/doi/pdf/10.1145/3709652) [SIGMOD 25]
@@ -538,7 +538,7 @@ Thanks to all authors of the paper/repository I cite :D
 15. [A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges](https://link.springer.com/content/pdf/10.1007/s44163-024-00175-8.pdf) [Discover Artificial Intelligence 24]
 
 ### Infrastructure
-1. [QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving](https://www.vldb.org/pvldb/vol20/p677-ni.pdf) [VLDB 26]
+1. [QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving](https://www.vldb.org/pvldb/vol20/p677-ni.pdf) [VLDB 27]
 2. [MTServe: Efficient Serving for Generative Recommendation Models with Hierarchical Caches](https://www.vldb.org/pvldb/vol20/p761-cheng.pdf) [VLDB 27]
 3. [Buoy: Efficient and Effective Cache Replacement for Prefix Caching]() [SIGMOD 27]
 4. [Update, Fast and Slow: Enabling Stall-Free Offloaded Training via Importance-aware Pipelining]() [SIGMOD 27]
