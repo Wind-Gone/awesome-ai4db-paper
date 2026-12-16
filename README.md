@@ -101,8 +101,8 @@ Thanks to all authors of the paper/repository I cite :D
   - [Tuning](#tuning)
 
 ## Learning-based Query Optimization
-1. [E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization: [Experiments & Analysis]]() [SIGMOD 27]
-2. [NQO: Query Optimization as a Learnable Function]() [SIGMOD 27]
+1. [E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization](https://dl.acm.org/doi/epdf/10.1145/3837107) [PACMMOD 26]
+2. [NeurQO: Query Optimization as a Learnable Function](https://dl.acm.org/doi/pdf/10.1145/3856358) [PACMMOD 26]
 3. [SEFRQO: A Self-Evolving Fine-Tuned RAG-Based Query Optimizer]() [SIGMOD 26]
 4. [NeurStore: Efficient In-database Deep Learning Model Management System]() [SIGMOD 26]
 5. [Lamba: A pretrained model for latency prediction over distributed databases](https://link.springer.com/article/10.1007/s00778-026-00970-y) [VLDBJ 26]
@@ -148,7 +148,7 @@ Thanks to all authors of the paper/repository I cite :D
 ### Cardinality Estimation
 
 #### Survey
-1. [How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis]]() [SIGMOD 27]
+1. [How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis]](https://dl.acm.org/doi/pdf/10.1145/3856352) [PACMMOD 26]
 2. [Metis: Workload-Aware Multi-Dimensional Histograms for Cardinality Estimation](https://www.vldb.org/pvldb/vol20/p122-huang.pdf) [VLDB 27]
 3. [CUBE: A Cardinality Estimator Based on Neural CDF](https://arxiv.org/pdf/2512.09622) [arXiv 26]
 4.  [A Practical Theory of Generalization in Selectivity Learning](https://arxiv.org/pdf/2409.07014) [VLDB 25]
@@ -459,7 +459,7 @@ Thanks to all authors of the paper/repository I cite :D
 
 ### General Tuning
 
-1. [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://www.vldb.org/pvldb/vol20/p338-wang.pdf) [VLDB 27]
+1. [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://arxiv.org/pdf/2603.28809) [arXiv 26] [![](https://img.shields.io/github/stars/Wangyibo321/WAter?style=social&label=Code+Stars)](https://github.com/Wangyibo321/WAter)
 2. [AGRL: An Agentic GraphRAG Framework with Reinforcement Learning for Database Configuration Debugging]() [SIGMOD 27]
 3. [AgentTune: An Agent-Based Large Language Model Framework for Database Knob Tuning]() [SIGMOD 26]
 4. [𝜆-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://dl.acm.org/doi/pdf/10.1145/3709652) [SIGMOD 25]
@@ -538,7 +538,7 @@ Thanks to all authors of the paper/repository I cite :D
 15. [A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges](https://link.springer.com/content/pdf/10.1007/s44163-024-00175-8.pdf) [Discover Artificial Intelligence 24]
 
 ### Infrastructure
-1. [QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving](https://www.vldb.org/pvldb/vol20/p677-yan.pdf) [VLDB 27]
+1. [QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving](https://www.vldb.org/pvldb/vol20/p677-ni.pdf) [VLDB 26]
 2. [MTServe: Efficient Serving for Generative Recommendation Models with Hierarchical Caches](https://www.vldb.org/pvldb/vol20/p761-cheng.pdf) [VLDB 27]
 3. [Buoy: Efficient and Effective Cache Replacement for Prefix Caching]() [SIGMOD 27]
 4. [Update, Fast and Slow: Enabling Stall-Free Offloaded Training via Importance-aware Pipelining]() [SIGMOD 27]
