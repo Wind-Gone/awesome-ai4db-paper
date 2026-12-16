@@ -101,8 +101,8 @@ Thanks to all authors of the paper/repository I cite :D
   - [Tuning](#tuning)
 
 ## Learning-based Query Optimization
-1. [E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization](https://dl.acm.org/doi/epdf/10.1145/3837107) [PACMMOD 26]
-2. [NeurQO: Query Optimization as a Learnable Function](https://dl.acm.org/doi/pdf/10.1145/3856358) [PACMMOD 26]
+1. [E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization](https://dl.acm.org/doi/epdf/10.1145/3837107) [SIGMOD 27]
+2. [NeurQO: Query Optimization as a Learnable Function](https://dl.acm.org/doi/pdf/10.1145/3856358) [SIGMOD 27]
 3. [SEFRQO: A Self-Evolving Fine-Tuned RAG-Based Query Optimizer]() [SIGMOD 26]
 4. [NeurStore: Efficient In-database Deep Learning Model Management System]() [SIGMOD 26]
 5. [Lamba: A pretrained model for latency prediction over distributed databases](https://link.springer.com/article/10.1007/s00778-026-00970-y) [VLDBJ 26]
@@ -148,7 +148,7 @@ Thanks to all authors of the paper/repository I cite :D
 ### Cardinality Estimation
 
 #### Survey
-1. [How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis]](https://dl.acm.org/doi/pdf/10.1145/3856352) [PACMMOD 26]
+1. [How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis]](https://dl.acm.org/doi/pdf/10.1145/3856352) [SIGMOD 27]
 2. [Metis: Workload-Aware Multi-Dimensional Histograms for Cardinality Estimation](https://www.vldb.org/pvldb/vol20/p122-huang.pdf) [VLDB 27]
 3. [CUBE: A Cardinality Estimator Based on Neural CDF](https://arxiv.org/pdf/2512.09622) [arXiv 26]
 4.  [A Practical Theory of Generalization in Selectivity Learning](https://arxiv.org/pdf/2409.07014) [VLDB 25]
